@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fondo">#12100E</color>
+    <color name="panel">#1B1916</color>
+    <color name="panel2">#2A2621</color>
+    <color name="borde">#34302A</color>
+    <color name="texto">#F3EEE6</color>
+    <color name="suave">#A69E92</color>
+    <color name="acento">#FFB547</color>
+    <color name="sobre_acento">#1A1206</color>
+    <color name="voz">#FFB547</color>
+    <color name="inst">#46D1B5</color>
+    <color name="peligro">#FF6B5E</color>
+</resources>

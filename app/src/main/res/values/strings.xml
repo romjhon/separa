@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Separa</string>
+    <string name="titulo">Separa la voz de la música.</string>
+    <string name="subtitulo">Todo se procesa en tu teléfono: sin cuentas, sin internet y sin límites.</string>
+    <string name="paso_modelo">PRIMERA VEZ</string>
+    <string name="modelo_falta">Descarga el modelo de IA (unos %1$d MB). Solo se hace una vez; después funciona sin internet.</string>
+    <string name="modelo_descargando">Descargando el modelo… %1$d por ciento</string>
+    <string name="descargar_modelo">Descargar modelo</string>
+    <string name="importar_modelo">¿Ya tienes el archivo .onnx? Cárgalo aquí</string>
+    <string name="paso_cancion">CANCIÓN</string>
+    <string name="sin_cancion">Ninguna canción elegida</string>
+    <string name="elegir">Elegir canción o video</string>
+    <string name="separar">Separar voz e instrumental</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="no_se_pudo">No se pudo separar</string>
+    <string name="nota_proceso">Deja la app abierta mientras trabaja. Según tu teléfono, puede tardar varios minutos por canción.</string>
+    <string name="listo">SEPARACIÓN LISTA</string>
+    <string name="voz">Voz</string>
+    <string name="instrumental">Instrumental</string>
+    <string name="escuchar">Escuchar</string>
+    <string name="pausar">Detener</string>
+    <string name="compartir">Compartir</string>
+    <string name="guardado_en">Las dos pistas están guardadas en la carpeta Música/Separa de tu teléfono, en formato WAV.</string>
+    <string name="no_reproduce">No se pudo reproducir la pista</string>
+    <string name="creditos">Modelo: UVR-MDX-NET Inst HQ 3 (Ultimate Vocal Remover). Motor: ONNX Runtime. Las pistas de canciones con derechos de autor son para uso personal.</string>
+</resources>
